@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>The Wedding of Supriyanto &amp; Betty — Undangan Pernikahan</title>
+<meta name="description" content="Undangan Pernikahan Supriyanto & Betty — 06 & 13 Desember 2026, Karanganyar.">
+<meta name="theme-color" content="#1E1409">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C15 6 20 8 20 14a8 8 0 0 1-16 0C4 8 9 6 12 2Z' fill='%23B89758'/%3E%3C/svg%3E">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: {
+      cream:'#FAF8F5', sand:'#F3EDE3',
+      espresso:{ DEFAULT:'#2A1D10', deep:'#1E1409', light:'#4A3421' },
+      gold:{ DEFAULT:'#B89758', light:'#D9BC85', pale:'#EFE3C8', deep:'#8C6D33' },
+      sage:{ DEFAULT:'#5F6F52', deep:'#46543C' },
+      charcoal:'#2C2C2C', muted:'#6B7280'
+    },
+    fontFamily: {
+      serif:['"Playfair Display"','serif'],
+      display:['"Cormorant Garamond"','serif'],
+      sans:['"Plus Jakarta Sans"','sans-serif'],
+      arabic:['Amiri','serif']
+    },
+    boxShadow: {
+      soft:'0 10px 30px -12px rgba(42,29,16,.20)',
+      card:'0 6px 24px -8px rgba(42,29,16,.14)',
+      glow:'0 0 26px rgba(217,188,133,.40)'
+    }
+  }}
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Amiri&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script defer src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+
+<style>
+  html{scroll-behavior:smooth}
+  body{font-family:'Plus Jakarta Sans',sans-serif}
+  ::selection{background:rgba(184,151,88,.35)}
+  :focus-visible{outline:2px solid #B89758;outline-offset:2px;border-radius:4px}
+
+  ::-webkit-scrollbar{width:10px;height:10px}
+  ::-webkit-scrollbar-track{background:#F3EDE3}
+  ::-webkit-scrollbar-thumb{background:linear-gradient(#D9BC85,#B89758);border-radius:99px;border:2px solid #F3EDE3}
+  ::-webkit-scrollbar-thumb:hover{background:#8C6D33}
+  *{scrollbar-width:thin;scrollbar-color:#B89758 #F3EDE3}
+  .wish-scroll::-webkit-scrollbar{width:6px}
+
+  .cover-h{height:100vh;height:100dvh}
+  #cover{transition:transform .9s cubic-bezier(.7,0,.25,1),opacity .9s ease}
+  #cover.cover-open{transform:translateY(-100%);opacity:0;pointer-events:none}
+
+  .petal{position:absolute;top:-28px;width:var(--size,14px);pointer-events:none;
+    animation:petalFall var(--dur,12s) linear var(--delay,0s) infinite}
+  @keyframes petalFall{
+    0%{transform:translate3d(0,-6vh,0) rotate(0deg);opacity:0}
+    8%{opacity:.9}85%{opacity:.7}
+    100%{transform:translate3d(var(--sway,40px),108vh,0) rotate(310deg);opacity:0}
+  }
+  .tick{animation:tickPop .5s ease}
+  @keyframes tickPop{0%{transform:scale(1.16);color:#EFE3C8}100%{transform:scale(1)}}
+  @keyframes lbIn{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+  @keyframes toastIn{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes wishIn{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:translateY(0)}}
+  .wish-enter{animation:wishIn .5s ease}
+  @keyframes pingSlow{0%{transform:scale(1);opacity:.7}80%,100%{transform:scale(1.65);opacity:0}}
+  .ring-ping{animation:pingSlow 2.2s cubic-bezier(0,0,.2,1) infinite}
+
+  .dock-btn{display:flex;flex-direction:column;align-items:center;gap:2px;flex:1;
+    padding:7px 2px;border-radius:999px;color:rgba(250,248,245,.72);transition:all .3s}
+  .dock-btn.dock-active{background:linear-gradient(135deg,#D9BC85,#B89758);color:#2A1D10;font-weight:700}
+
+  .no-aos [data-aos]{opacity:1!important;transform:none!important;transition:none!important}
+
+  @media (max-height:680px){
+    .cover-compact-hide{display:none}
+    #cover-names span[data-cfg]{font-size:1.9rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+
+<body class="overflow-hidden bg-espresso-deep text-charcoal antialiased">
+
+<!-- ═══════════ DEFS ORNAMEN JAWA ═══════════ -->
+<svg width="0" height="0" class="absolute" aria-hidden="true">
+  <defs>
+    <pattern id="pat-kawung" width="72" height="72" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#B89758" stroke-width="1">
+        <ellipse cx="36" cy="16" rx="11" ry="16"/><ellipse cx="36" cy="56" rx="11" ry="16"/>
+        <ellipse cx="16" cy="36" rx="16" ry="11"/><ellipse cx="56" cy="36" rx="16" ry="11"/>
+        <ellipse cx="0" cy="0" rx="11" ry="16"/><ellipse cx="72" cy="0" rx="11" ry="16"/>
+        <ellipse cx="0" cy="72" rx="11" ry="16"/><ellipse cx="72" cy="72" rx="11" ry="16"/>
+      </g><circle cx="36" cy="36" r="2" fill="#B89758"/>
+    </pattern>
+    <pattern id="pat-truntum" width="56" height="56" patternUnits="userSpaceOnUse">
+      <g fill="#B89758">
+        <path d="M14 7 L15.8 12.2 L21 14 L15.8 15.8 L14 21 L12.2 15.8 L7 14 L12.2 12.2 Z"/>
+        <path d="M42 35 L43.8 40.2 L49 42 L43.8 43.8 L42 49 L40.2 43.8 L35 42 L40.2 40.2 Z"/>
+        <circle cx="42" cy="14" r="1.3"/><circle cx="14" cy="42" r="1.3"/>
+      </g>
+    </pattern>
+    <pattern id="pat-parang" width="40" height="40" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#B89758" stroke-width="1.6">
+        <path d="M0 40 Q10 30 20 20 T40 0"/><path d="M0 20 Q5 15 10 10 T20 0"/><path d="M20 40 Q25 35 30 30 T40 20"/>
+      </g>
+    </pattern>
+
+    <!-- Gunungan / Kayon -->
+    <symbol id="s-gunungan" viewBox="0 0 120 170">
+      <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <path stroke-width="2" d="M60 6 C74 26 97 40 105 64 C113 90 109 118 97 138 C88 153 74 162 60 166 C46 162 32 153 23 138 C11 118 7 90 15 64 C23 40 46 26 60 6 Z"/>
+        <path stroke-width="1.2" d="M60 16 C71 32 90 45 97 66 C104 89 100 114 90 132 C82 146 71 154 60 158 C49 154 38 146 30 132 C20 114 16 89 23 66 C30 45 49 32 60 16 Z"/>
+        <path stroke-width="1.4" d="M60 150 V66"/>
+        <path stroke-width="1.4" d="M60 118 C50 114 43 106 45 97 C47 90 55 89 58 95 M60 118 C70 114 77 106 75 97 C73 90 65 89 62 95"/>
+        <path stroke-width="1.4" d="M60 96 C52 92 47 85 49 78 C51 72 57 72 59 77 M60 96 C68 92 73 85 71 78 C69 72 63 72 61 77"/>
+        <circle stroke-width="1.4" cx="60" cy="56" r="9"/>
+        <path stroke-width="1.4" d="M48 52 C50 44 56 40 60 40 C64 40 70 44 72 52"/>
+        <path stroke-width="1.4" d="M26 92 C18 88 16 79 23 74 C29 70 35 74 34 81 C33 86 28 87 26 84 M94 92 C102 88 104 79 97 74 C91 70 85 74 86 81 C87 86 92 87 94 84"/>
+        <path stroke-width="1.4" d="M46 150 V128 H52 V150 M68 150 V128 H74 V150 M52 132 C52 121 68 121 68 132 M60 150 V136 M40 150 H80"/>
+      </g>
+      <g fill="currentColor"><circle cx="45" cy="97" r="2"/><circle cx="75" cy="97" r="2"/><circle cx="49" cy="78" r="2"/><circle cx="71" cy="78" r="2"/></g>
+    </symbol>
+
+    <!-- Untaian melati vertikal -->
+    <symbol id="s-melati" viewBox="0 0 26 170">
+      <path d="M13 0 V120" stroke="var(--string,#C9AD79)" stroke-width="1.2" fill="none"/>
+      <g stroke="var(--budline,#B89758)" stroke-width=".8">
+        <g transform="translate(13,22)"><path d="M0 0 C-3 2 -5 4 -6 8" fill="none"/><ellipse cx="-6" cy="12" rx="3.4" ry="5.4" fill="var(--bud,#FFF7E8)"/><path d="M-6 17.4 v3" fill="none"/></g>
+        <g transform="translate(13,48) scale(-1,1)"><path d="M0 0 C-3 2 -5 4 -6 8" fill="none"/><ellipse cx="-6" cy="12" rx="3.4" ry="5.4" fill="var(--bud,#FFF7E8)"/><path d="M-6 17.4 v3" fill="none"/></g>
+        <g transform="translate(13,74)"><path d="M0 0 C-3 2 -5 4 -6 8" fill="none"/><ellipse cx="-6" cy="12" rx="3.4" ry="5.4" fill="var(--bud,#FFF7E8)"/><path d="M-6 17.4 v3" fill="none"/></g>
+        <g transform="translate(13,100) scale(-1,1)"><path d="M0 0 C-3 2 -5 4 -6 8" fill="none"/><ellipse cx="-6" cy="12" rx="3.4" ry="5.4" fill="var(--bud,#FFF7E8)"/><path d="M-6 17.4 v3" fill="none"/></g>
+      </g>
+      <path d="M13 120 C9 124 8 129 10 133 C13 131 14 126 13 120 Z" fill="var(--leaf,#5F6F52)"/>
+      <path d="M13 120 C17 124 18 129 16 133 C13 131 12 126 13 120 Z" fill="var(--leaf,#5F6F52)"/>
+      <g stroke="var(--budline,#B89758)" stroke-width=".8" fill="var(--bud,#FFF7E8)">
+        <ellipse cx="8" cy="138" rx="3" ry="5.5" transform="rotate(-24 8 138)"/>
+        <ellipse cx="18" cy="138" rx="3" ry="5.5" transform="rotate(24 18 138)"/>
+        <ellipse cx="13" cy="140" rx="4" ry="7"/>
+      </g>
+      <path d="M13 147 v4" stroke="var(--budline,#B89758)" stroke-width=".8"/>
+    </symbol>
+
+    <!-- GARLAND MELATI PELAMINAN (horizontal, untuk atas tiap section) -->
+    <symbol id="s-garland" viewBox="0 0 400 64">
+      <path d="M0 6 Q50 52 100 6 Q150 52 200 6 Q250 52 300 6 Q350 52 400 6" fill="none" stroke="var(--string,#C9AD79)" stroke-width="1.4"/>
+      <g fill="var(--budline,#B89758)">
+        <circle cx="0" cy="6" r="2"/><circle cx="100" cy="6" r="2"/><circle cx="200" cy="6" r="2"/><circle cx="300" cy="6" r="2"/><circle cx="400" cy="6" r="2"/>
+      </g>
+      <g fill="var(--leaf,#5F6F52)">
+        <path d="M100 6 C96 10 95 14 97 18 C100 16 101 10 100 6 Z"/><path d="M100 6 C104 10 105 14 103 18 C100 16 99 10 100 6 Z"/>
+        <path d="M200 6 C196 10 195 14 197 18 C200 16 201 10 200 6 Z"/><path d="M200 6 C204 10 205 14 203 18 C200 16 199 10 200 6 Z"/>
+        <path d="M300 6 C296 10 295 14 297 18 C300 16 301 10 300 6 Z"/><path d="M300 6 C304 10 305 14 303 18 C300 16 299 10 300 6 Z"/>
+      </g>
+      <g stroke="var(--budline,#B89758)" stroke-width=".8">
+        <g transform="translate(50,29)"><path d="M0 0 v5" fill="none"/><ellipse cx="0" cy="11" rx="3.2" ry="5.6" fill="var(--bud,#FFF7E8)"/><path d="M0 16.6 v3.4" fill="none"/></g>
+        <g transform="translate(150,29)"><path d="M0 0 v5" fill="none"/><ellipse cx="0" cy="11" rx="3.2" ry="5.6" fill="var(--bud,#FFF7E8)"/><path d="M0 16.6 v3.4" fill="none"/></g>
+        <g transform="translate(250,29)"><path d="M0 0 v5" fill="none"/><ellipse cx="0" cy="11" rx="3.2" ry="5.6" fill="var(--bud,#FFF7E8)"/><path d="M0 16.6 v3.4" fill="none"/></g>
+        <g transform="translate(350,29)"><path d="M0 0 v5" fill="none"/><ellipse cx="0" cy="11" rx="3.2" ry="5.6" fill="var(--bud,#FFF7E8)"/><path d="M0 16.6 v3.4" fill="none"/></g>
+        <g transform="translate(36,24)"><ellipse cx="0" cy="6" rx="2.3" ry="4" fill="var(--bud,#FFF7E8)"/><path d="M0 10 v2.4" fill="none"/></g>
+        <g transform="translate(64,24)"><ellipse cx="0" cy="6" rx="2.3" ry="4" fill="var(--bud,#FFF7E8)"/><path d="M0 10 v2.4" fill="none"/></g>
+        <g transform="translate(136,24)"><ellipse cx="0" cy="6" rx="2.3" ry="4" fill="var(--bud,#FFF7E8)"/><path d="M0 10 v2.4" fill="none"/></g>
+        <g transform="translate(164,24)"><ellipse cx="0" cy="6" rx="2.3" ry="4" fill="var(--bud,#FFF7E8)"/><path d="M0 10 v2.4" fill="none"/></g>
+        <g transform="translate(236,24)"><ellipse cx="0" cy="6" rx="2.3" ry="4" fill="var(--bud,#FFF7E8)"/><path d="M0 10 v2.4" fill="none"/></g>
+        <g transform="translate(264,24)"><ellipse cx="0" cy="6" rx="2.3" ry="4" fill="var(--bud,#FFF7E8)"/><path d="M0 10 v2.4" fill="none"/></g>
+        <g transform="translate(336,24)"><ellipse cx="0" cy="6" rx="2.3" ry="4" fill="var(--bud,#FFF7E8)"/><path d="M0 10 v2.4" fill="none"/></g>
+        <g transform="translate(364,24)"><ellipse cx="0" cy="6" rx="2.3" ry="4" fill="var(--bud,#FFF7E8)"/><path d="M0 10 v2.4" fill="none"/></g>
+      </g>
+    </symbol>
+
+    <!-- Bunga melati 5 kelopak -->
+    <symbol id="s-flower" viewBox="0 0 24 24">
+      <g fill="var(--petal,#F6EBD4)" stroke="var(--petalline,#B89758)" stroke-width=".9">
+        <ellipse cx="12" cy="6.5" rx="3" ry="4.6"/>
+        <ellipse cx="12" cy="6.5" rx="3" ry="4.6" transform="rotate(72 12 12)"/>
+        <ellipse cx="12" cy="6.5" rx="3" ry="4.6" transform="rotate(144 12 12)"/>
+        <ellipse cx="12" cy="6.5" rx="3" ry="4.6" transform="rotate(216 12 12)"/>
+        <ellipse cx="12" cy="6.5" rx="3" ry="4.6" transform="rotate(288 12 12)"/>
+      </g><circle cx="12" cy="12" r="2" fill="var(--pcore,#B89758)"/>
+    </symbol>
+
+    <!-- SIGER (mahkota pengantin putri Jawa) -->
+    <symbol id="s-siger" viewBox="0 0 80 48">
+      <g fill="var(--petal,#EAD9B7)" stroke="currentColor" stroke-width="1">
+        <ellipse cx="40" cy="22" rx="3.4" ry="15"/>
+        <ellipse cx="40" cy="22" rx="3.4" ry="15" transform="rotate(22 40 38)"/>
+        <ellipse cx="40" cy="22" rx="3.4" ry="15" transform="rotate(-22 40 38)"/>
+        <ellipse cx="40" cy="22" rx="3.4" ry="15" transform="rotate(44 40 38)"/>
+        <ellipse cx="40" cy="22" rx="3.4" ry="15" transform="rotate(-44 40 38)"/>
+      </g>
+      <path d="M14 40 Q40 48 66 40" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M17 36 Q40 43 63 36" fill="none" stroke="currentColor" stroke-width="1"/>
+      <g fill="currentColor"><circle cx="28" cy="41" r="1.2"/><circle cx="40" cy="42.5" r="1.2"/><circle cx="52" cy="41" r="1.2"/></g>
+    </symbol>
+
+    <!-- BLANGKON (pengantin kakung Jawa) -->
+    <symbol id="s-blangkon" viewBox="0 0 64 44">
+      <g fill="none" stroke="currentColor" stroke-linecap="round">
+        <path stroke-width="1.6" d="M8 34 C8 16 20 8 32 8 C44 8 54 16 54 34"/>
+        <path stroke-width="1.6" d="M8 34 H54"/>
+        <path stroke-width="1" d="M9 30 H53"/>
+        <path stroke-width="1" d="M15 29 C17 22 20 17 25 13"/>
+      </g>
+      <circle cx="53" cy="30" r="5.5" fill="var(--petal,#EAD9B7)" stroke="currentColor" stroke-width="1.4"/>
+      <g fill="currentColor"><circle cx="28" cy="19" r="1.2"/><circle cx="36" cy="15" r="1.2"/><circle cx="43" cy="21" r="1.2"/></g>
+    </symbol>
+
+    <symbol id="s-divider" viewBox="0 0 220 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+        <path d="M8 12 H84 M136 12 H212"/>
+        <path d="M84 12 C92 5 100 5 105 10 M136 12 C128 5 120 5 115 10"/>
+        <circle cx="110" cy="6.5" r="2.6"/><circle cx="115.2" cy="10.2" r="2.6"/><circle cx="113.2" cy="16.4" r="2.6"/><circle cx="106.8" cy="16.4" r="2.6"/><circle cx="104.8" cy="10.2" r="2.6"/>
+      </g>
+      <g fill="currentColor"><circle cx="110" cy="12" r="1.6"/><circle cx="90" cy="12" r="1.4"/><circle cx="130" cy="12" r="1.4"/></g>
+    </symbol>
+
+    <symbol id="s-curl" viewBox="0 0 28 28">
+      <path d="M4 24 C4 12 12 4 22 6 C27 7 28 14 23 16 C19 17.5 16 14 18 10 C19 8 22 8 22 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="22" cy="10" r="1.2" fill="currentColor"/>
+    </symbol>
+
+    <!-- Ikon -->
+    <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10 H21 M8 3 V7 M16 3 V7"/></g></symbol>
+    <symbol id="i-calplus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10 H21 M8 3 V7 M16 3 V7 M12 13 v6 M9 16 h6"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7 v5 l3 2"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21 C12 21 5 13.5 5 8.8 A7 7 0 0 1 19 8.8 C19 13.5 12 21 12 21 Z"/><circle cx="12" cy="9" r="2.5"/></g></symbol>
+    <symbol id="i-nav" viewBox="0 0 24 24"><path d="M3 11 L21 3 L13 21 L11 13 Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4"/><path d="M5 12 V21 H19 V12 M12 8 V21 M12 8 C8 8 6 6 7 4 C8 2 11 3 12 8 C13 3 16 2 17 4 C18 6 16 8 12 8"/></g></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15 H4 a2 2 0 0 1 -2 -2 V4 a2 2 0 0 1 2 -2 h9 a2 2 0 0 1 2 2 v1"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12 l5 5 L20 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6 L18 18 M18 6 L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9 a2.5 2.5 0 1 1 3.4 2.3 c-.8 .3 -.9 1 -.9 1.7"/></g><circle cx="12" cy="17" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7 h16 M9 7 V5 a1 1 0 0 1 1 -1 h4 a1 1 0 0 1 1 1 v2 M6 7 l1 13 h10 l1 -13 M10 11 v6 M14 11 v6"/></g></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5 L19 12 L8 19 Z" fill="currentColor"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><g fill="currentColor"><rect x="7" y="5" width="3.5" height="14" rx="1"/><rect x="13.5" y="5" width="3.5" height="14" rx="1"/></g></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M9 18 V5 L19 3 V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path d="M4 4 L20 20" stroke-linecap="round"/></g></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 L11 13 M22 2 L15 22 L11 13 L2 9 Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="M15 6 l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="M9 6 l6 6 -6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chev-d" viewBox="0 0 24 24"><path d="M6 9 l6 6 6 -6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 11 L12 3 L21 11 M5 10 V21 H19 V10"/><rect x="10" y="14" width="4" height="7"/></g></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M3.5 20 c0 -3.5 2.5 -5.5 5.5 -5.5 s5.5 2 5.5 5.5"/><circle cx="17" cy="9" r="3"/><path d="M16 14.6 c2.8 .3 4.5 2.2 4.5 5.4"/></g></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 17 l5 -5 4 4 3 -3 6 6"/></g><circle cx="8.5" cy="10" r="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 15 a2 2 0 0 1 -2 2 H8 l-5 4 V5 a2 2 0 0 1 2 -2 h14 a2 2 0 0 1 2 2 Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-envelope" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 10 L12 3 L21 10 V20 a1 1 0 0 1 -1 1 H4 a1 1 0 0 1 -1 -1 Z"/><path d="M3 10 l9 6 9 -6"/></g></symbol>
+    <symbol id="i-rings" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><circle cx="9" cy="13" r="5.5"/><circle cx="15" cy="13" r="5.5"/><path d="M15 4 l2.5 3 -2.5 3 -2.5 -3 Z"/></g></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 9 h18"/></g><circle cx="16.5" cy="13.5" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8 4 L4 7 l2 3 2 -1 V20 h8 V9 l2 1 2 -3 -4 -3 a4 3 0 0 1 -8 0 Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14 h3 v3 h-3 Z M20 14 v3 M14 20 h3 M20 20 h1"/></g></symbol>
+  </defs>
+</svg>
+
+<noscript>
+  <div style="position:fixed;inset:0;z-index:200;background:#1E1409;color:#EFE3C8;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;font-family:sans-serif">
+    Mohon aktifkan JavaScript untuk membuka undangan ini. 🙏
+  </div>
+</noscript>
+
+<!-- Latar desktop -->
+<div class="pointer-events-none fixed inset-0 z-0" aria-hidden="true">
+  <svg class="h-full w-full opacity-[0.05]"><rect width="100%" height="100%" fill="url(#pat-parang)"/></svg>
+  <svg class="absolute left-[5%] top-1/2 hidden h-[420px] w-72 -translate-y-1/2 text-gold/10 lg:block"><use href="#s-gunungan"/></svg>
+  <svg class="absolute right-[5%] top-1/2 hidden h-[420px] w-72 -translate-y-1/2 text-gold/10 lg:block"><use href="#s-gunungan"/></svg>
+</div>
+
+<!-- ═══════════ COVER ═══════════ -->
+<div id="cover" class="fixed inset-0 z-[70] bg-espresso-deep">
+  <svg class="absolute inset-0 h-full w-full opacity-[0.10]" aria-hidden="true"><rect width="100%" height="100%" fill="url(#pat-kawung)"/></svg>
+  <div class="absolute left-1/2 top-1/2 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold/15 blur-3xl" aria-hidden="true"></div>
+  <div class="absolute inset-0" style="box-shadow:inset 0 0 140px rgba(0,0,0,.6)" aria-hidden="true"></div>
+  <div id="coverPetals" class="absolute inset-0 overflow-hidden" aria-hidden="true"></div>
+  <svg class="absolute left-4 top-0 h-32 w-5 cover-compact-hide" style="--bud:#FFF7E8" aria-hidden="true"><use href="#s-melati"/></svg>
+  <svg class="absolute right-4 top-0 h-32 w-5 cover-compact-hide" style="--bud:#FFF7E8" aria-hidden="true"><use href="#s-melati"/></svg>
+
+  <div class="cover-h relative mx-auto flex w-full max-w-sm flex-col items-center px-6 py-4 text-center">
+    <svg class="h-10 w-7 shrink-0 text-gold-light" aria-hidden="true"><use href="#s-gunungan"/></svg>
+    <p class="mt-1 text-[10px] uppercase tracking-[0.35em] text-gold-pale/80">Undangan Pernikahan</p>
+    <h1 id="cover-names" class="mt-1 flex flex-col items-center font-serif font-semibold leading-tight">
+      <span data-cfg="couple.groom.nick" class="bg-gradient-to-b from-[#F0DDB4] via-gold-light to-gold bg-clip-text text-4xl text-transparent">Supriyanto</span>
+      <span class="font-display text-xl italic leading-none text-gold-pale">&amp;</span>
+      <span data-cfg="couple.bride.nick" class="bg-gradient-to-b from-[#F0DDB4] via-gold-light to-gold bg-clip-text text-4xl text-transparent">Betty</span>
+    </h1>
+    <div class="mt-1.5 flex items-center gap-3 text-gold-pale/90">
+      <span class="h-px w-8 bg-gold/50"></span>
+      <p class="text-xs tracking-wide" data-cfg="dateRange">Minggu, 06 &amp; 13 Desember 2026</p>
+      <span class="h-px w-8 bg-gold/50"></span>
+    </div>
+
+    <div class="relative my-3 min-h-0 w-full max-w-[250px] flex-1">
+      <svg class="absolute -top-3.5 left-1/2 z-10 h-9 w-7 -translate-x-1/2 text-gold-light" aria-hidden="true"><use href="#s-gunungan"/></svg>
+      <svg class="absolute -left-3 bottom-2 h-7 w-7 -scale-x-100 text-gold/70" aria-hidden="true"><use href="#s-curl"/></svg>
+      <svg class="absolute -right-3 bottom-2 h-7 w-7 text-gold/70" aria-hidden="true"><use href="#s-curl"/></svg>
+      <div class="absolute inset-0 rounded-t-full rounded-b-[22px] border border-gold/60 p-1.5 shadow-glow">
+        <div class="h-full w-full overflow-hidden rounded-t-full rounded-b-[16px] border border-gold/40">
+          <img src="assets/images/cover-bg.jpg" alt="Supriyanto dan Betty dalam busana adat Jawa" class="h-full w-full object-cover object-[center_18%]">
+        </div>
+      </div>
+    </div>
+
+    <div class="w-full shrink-0 rounded-2xl border border-gold/30 bg-white/[0.06] px-4 py-2.5 backdrop-blur-sm">
+      <p class="text-[10px] tracking-wide text-cream/70">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+      <p id="guest-name-cover" class="mt-0.5 font-display text-xl italic leading-snug text-gold-light">Tamu Undangan</p>
+    </div>
+    <button id="btn-open" class="mt-3 flex shrink-0 items-center gap-2 rounded-full bg-gradient-to-br from-gold-light via-gold to-gold-deep px-7 py-3 text-sm font-bold text-espresso-deep shadow-glow transition-transform duration-300 hover:scale-105 active:scale-95">
+      <svg class="h-5 w-5" aria-hidden="true"><use href="#i-envelope"/></svg>Buka Undangan
+    </button>
+    <p class="cover-compact-hide mt-2 shrink-0 text-[9px] text-cream/40">Mohon maaf apabila terdapat kesalahan penulisan nama &amp; gelar</p>
+  </div>
+</div>
+
+<!-- ═══════════ KONTEN UTAMA ═══════════ -->
+<main id="main-content" tabindex="-1" class="relative z-10 mx-auto min-h-screen max-w-[430px] bg-cream shadow-soft ring-1 ring-gold/20 outline-none">
+
+  <audio id="bg-music" loop preload="auto"><source src="assets/audio/backsound.mp3" type="audio/mpeg"></audio>
+
+  <!-- ── BERANDA ── -->
+  <section id="beranda" class="relative overflow-hidden bg-cream px-6 pb-16 pt-24 text-center scroll-mt-4">
+    <svg class="absolute inset-0 h-full w-full opacity-[0.06]" aria-hidden="true"><rect width="100%" height="100%" fill="url(#pat-truntum)"/></svg>
+    <div id="heroPetals" class="absolute inset-0 overflow-hidden" aria-hidden="true"></div>
+    <div class="absolute inset-x-0 top-0 flex justify-between px-5 opacity-80" style="--bud:#E7D3AC;--budline:#B89758;--string:#C9AD79" aria-hidden="true">
+      <svg class="h-20 w-4"><use href="#s-melati"/></svg><svg class="h-28 w-4"><use href="#s-melati"/></svg>
+      <svg class="h-16 w-4"><use href="#s-melati"/></svg><svg class="h-28 w-4"><use href="#s-melati"/></svg>
+      <svg class="h-20 w-4"><use href="#s-melati"/></svg>
+    </div>
+
+    <div class="relative">
+      <svg class="mx-auto h-16 w-12 text-gold" data-aos="fade-down" aria-hidden="true"><use href="#s-gunungan"/></svg>
+      <p class="mt-3 text-[10px] uppercase tracking-[0.35em] text-sage" lang="jv" data-aos="fade-up">Sugeng Rawuh</p>
+      <p class="mt-4 font-arabic text-2xl text-espresso-light" lang="ar" dir="rtl" data-aos="fade-up" data-aos-delay="80">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+      <p class="mt-5 text-xs uppercase tracking-[0.25em] text-muted" data-aos="fade-up" data-aos-delay="140">The Wedding Of</p>
+      <h2 class="mt-1 flex flex-col items-center font-serif font-semibold text-espresso" data-aos="zoom-in" data-aos-delay="200">
+        <span data-cfg="couple.groom.nick" class="text-5xl leading-tight">Supriyanto</span>
+        <span class="font-display text-3xl italic leading-none text-gold-deep">&amp;</span>
+        <span data-cfg="couple.bride.nick" class="text-5xl leading-tight">Betty</span>
+      </h2>
+      <svg class="mx-auto mt-3 h-5 w-44 text-gold" data-aos="fade-up" data-aos-delay="260" aria-hidden="true"><use href="#s-divider"/></svg>
+
+      <div class="mt-5 inline-flex items-center gap-2 rounded-full border border-gold/40 bg-white px-5 py-2 shadow-card" data-aos="fade-up" data-aos-delay="300">
+        <svg class="h-4 w-4 text-gold-deep" aria-hidden="true"><use href="#i-calendar"/></svg>
+        <span class="text-sm font-semibold text-espresso" data-cfg="dateRange">Minggu, 06 &amp; 13 Desember 2026</span>
+      </div>
+
+      <div class="relative mx-auto mt-8 max-w-[300px]" data-aos="fade-up" data-aos-delay="360">
+        <svg class="absolute -left-2 -top-2 z-10 h-7 w-7" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+        <svg class="absolute -right-2 -top-2 z-10 h-7 w-7" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+        <div class="rounded-t-full rounded-b-[24px] border border-gold/50 p-1.5">
+          <img src="assets/images/cover-bg.jpg" alt="Foto prewedding Supriyanto dan Betty" class="h-72 w-full rounded-t-full rounded-b-[18px] object-cover object-[center_25%]">
+        </div>
+        <svg class="absolute -bottom-3 left-1/2 h-6 w-40 -translate-x-1/2 text-gold" aria-hidden="true"><use href="#s-divider"/></svg>
+      </div>
+
+      <div class="relative mt-10 overflow-hidden rounded-2xl border border-gold/25 bg-white p-6 text-left shadow-card" data-aos="fade-up">
+        <svg class="absolute -bottom-8 -right-5 h-40 w-28 text-gold opacity-[0.08]" aria-hidden="true"><use href="#s-gunungan"/></svg>
+        <svg class="absolute left-1.5 top-1.5 h-4 w-4" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+        <svg class="absolute right-1.5 top-1.5 h-4 w-4" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+        <svg class="absolute bottom-1.5 left-1.5 h-4 w-4" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+        <svg class="h-6 w-6" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+        <blockquote class="relative mt-3 font-display text-lg italic leading-relaxed text-espresso-light">
+          “Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri, supaya kamu merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang.”
+        </blockquote>
+        <p class="relative mt-3 text-xs font-bold uppercase tracking-widest text-gold-deep">— QS. Ar-Rum : 21</p>
+      </div>
+
+      <a data-cal="akad" href="#" target="_blank" rel="noopener"
+         class="mt-6 inline-flex items-center gap-2 rounded-full bg-sage px-6 py-2.5 text-sm font-semibold text-cream transition-colors hover:bg-sage-deep" data-aos="fade-up">
+        <svg class="h-4 w-4" aria-hidden="true"><use href="#i-calplus"/></svg>Simpan Tanggal Akad
+      </a>
+
+      <div class="mt-8 flex justify-center text-gold-deep animate-bounce" aria-hidden="true">
+        <svg class="h-5 w-5"><use href="#i-chev-d"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MEMPELAI ── -->
+  <section id="mempelai" class="relative overflow-hidden bg-white px-6 pb-16 pt-24 scroll-mt-4">
+    <svg class="absolute inset-0 h-full w-full opacity-[0.05]" aria-hidden="true"><rect width="100%" height="100%" fill="url(#pat-kawung)"/></svg>
+    <svg class="absolute inset-x-0 top-0 w-full" style="--bud:#E7D3AC" aria-hidden="true"><use href="#s-garland"/></svg>
+    <svg class="absolute left-1/2 top-1/2 h-80 w-56 -translate-x-1/2 -translate-y-1/2 text-gold opacity-[0.05]" aria-hidden="true"><use href="#s-gunungan"/></svg>
+
+    <div class="relative text-center">
+      <p class="text-[10px] uppercase tracking-[0.35em] text-gold-deep" data-aos="fade-up">Kedua Mempelai</p>
+      <h2 class="mt-2 font-serif text-3xl font-semibold text-espresso" data-aos="fade-up">Sang Pengantin</h2>
+      <svg class="mx-auto mt-3 h-5 w-44 text-gold" data-aos="fade-up" aria-hidden="true"><use href="#s-divider"/></svg>
+      <p class="mx-auto mt-4 max-w-xs text-sm leading-relaxed text-muted" data-aos="fade-up">Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami:</p>
+
+      <!-- Kakung -->
+      <div class="mt-10" data-aos="fade-up">
+        <svg class="mx-auto h-9 w-14 text-gold-deep" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-blangkon"/></svg>
+        <p class="mt-1 text-[10px] uppercase tracking-[0.3em] text-sage" lang="jv">Mempelai Kakung</p>
+        <div class="relative mx-auto mt-3 w-44">
+          <div class="rounded-t-full rounded-b-[20px] border border-gold/50 p-1.5">
+            <img src="assets/images/mempelai-pria.jpg" alt="Supriyanto" class="h-56 w-full rounded-t-full rounded-b-[14px] object-cover object-top">
+          </div>
+          <svg class="absolute -bottom-2 -left-2 h-7 w-7" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+          <svg class="absolute -bottom-2 -right-2 h-7 w-7" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+        </div>
+        <h3 class="mt-5 font-serif text-2xl font-semibold text-espresso" data-cfg="couple.groom.full">Supriyanto, S.M.</h3>
+        <p class="mt-2 text-xs text-muted">Putra dari</p>
+        <p class="mt-0.5 text-sm font-semibold text-charcoal" data-cfg="couple.groom.parents">Bpk. Padmo Sumarno &amp; Almh. Ibu Suginah</p>
+        <p class="text-xs text-muted" data-cfg="locationLine">Karanganyar, Jawa Tengah</p>
+        <a data-ig="groom" href="#" target="_blank" rel="noopener" class="mt-3 hidden items-center gap-1.5 rounded-full border border-gold/50 px-4 py-1.5 text-xs font-semibold text-gold-deep transition-colors hover:bg-gold hover:text-espresso">
+          <svg class="h-3.5 w-3.5" aria-hidden="true"><use href="#i-instagram"/></svg><span data-ig-label></span>
+        </a>
+      </div>
+
+      <div class="my-8 flex items-center justify-center gap-3" data-aos="zoom-in" aria-hidden="true">
+        <svg class="h-6 w-6 -scale-x-100 text-gold"><use href="#s-curl"/></svg>
+        <span class="font-display text-5xl italic text-gold-deep">&amp;</span>
+        <svg class="h-6 w-6 text-gold"><use href="#s-curl"/></svg>
+      </div>
+
+      <!-- Putri -->
+      <div data-aos="fade-up">
+        <svg class="mx-auto h-10 w-16 text-gold-deep" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-siger"/></svg>
+        <p class="mt-1 text-[10px] uppercase tracking-[0.3em] text-sage" lang="jv">Mempelai Putri</p>
+        <div class="relative mx-auto mt-3 w-44">
+          <div class="rounded-t-full rounded-b-[20px] border border-gold/50 p-1.5">
+            <img src="assets/images/mempelai-wanita.jpg" alt="Betty Kusumadewi" class="h-56 w-full rounded-t-full rounded-b-[14px] object-cover object-top">
+          </div>
+          <svg class="absolute -bottom-2 -left-2 h-7 w-7" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+          <svg class="absolute -bottom-2 -right-2 h-7 w-7" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+        </div>
+        <h3 class="mt-5 font-serif text-2xl font-semibold text-espresso" data-cfg="couple.bride.full">Betty Kusumadewi, S.T.</h3>
+        <p class="mt-2 text-xs text-muted">Putri dari</p>
+        <p class="mt-0.5 text-sm font-semibold text-charcoal" data-cfg="couple.bride.parents">Alm. Bpk. Sumat Mustopo &amp; Ibu Heru Roro Setyowati</p>
+        <p class="text-xs text-muted" data-cfg="locationLine">Karanganyar, Jawa Tengah</p>
+        <a data-ig="bride" href="#" target="_blank" rel="noopener" class="mt-3 hidden items-center gap-1.5 rounded-full border border-gold/50 px-4 py-1.5 text-xs font-semibold text-gold-deep transition-colors hover:bg-gold hover:text-espresso">
+          <svg class="h-3.5 w-3.5" aria-hidden="true"><use href="#i-instagram"/></svg><span data-ig-label></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── HITUNG MUNDUR GANDA ── -->
+  <section id="countdown" class="relative overflow-hidden bg-espresso px-6 pb-14 pt-20 text-center">
+    <svg class="absolute inset-0 h-full w-full opacity-[0.12]" aria-hidden="true"><rect width="100%" height="100%" fill="url(#pat-parang)"/></svg>
+    <svg class="absolute inset-x-0 top-0 w-full" style="--bud:#F0DDB4;--string:#8C6D33" aria-hidden="true"><use href="#s-garland"/></svg>
+    <div class="relative">
+      <p class="text-[10px] uppercase tracking-[0.35em] text-gold-pale/80" data-aos="fade-up">Menuju Hari Bahagia</p>
+      <div class="mt-2 flex items-center justify-center gap-3" data-aos="fade-up">
+        <svg class="h-9 w-6 text-gold/80" aria-hidden="true"><use href="#s-gunungan"/></svg>
+        <h2 class="font-serif text-3xl font-semibold text-cream">Menghitung Hari</h2>
+        <svg class="h-9 w-6 text-gold/80" aria-hidden="true"><use href="#s-gunungan"/></svg>
+      </div>
+
+      <div class="mt-7 space-y-4">
+        <!-- Akad -->
+        <div id="cd-akad" class="rounded-2xl border border-gold/30 bg-white/[0.06] p-4" data-aos="fade-up">
+          <div class="flex items-center justify-between gap-2">
+            <span class="rounded-full bg-gold/20 px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-gold-light">Akad Nikah</span>
+            <span class="text-[11px] text-cream/70" data-cfg="events.akad.dateShort">Minggu, 06 Des 2026</span>
+          </div>
+          <div class="mt-3 grid grid-cols-4 gap-2">
+            <div class="rounded-xl border border-gold/20 bg-espresso-deep/60 py-2.5"><span data-unit="days" class="block font-serif text-2xl font-semibold tabular-nums text-gold-light">00</span><span class="block text-[9px] text-cream/60">Hari</span></div>
+            <div class="rounded-xl border border-gold/20 bg-espresso-deep/60 py-2.5"><span data-unit="hours" class="block font-serif text-2xl font-semibold tabular-nums text-gold-light">00</span><span class="block text-[9px] text-cream/60">Jam</span></div>
+            <div class="rounded-xl border border-gold/20 bg-espresso-deep/60 py-2.5"><span data-unit="minutes" class="block font-serif text-2xl font-semibold tabular-nums text-gold-light">00</span><span class="block text-[9px] text-cream/60">Menit</span></div>
+            <div class="rounded-xl border border-gold/20 bg-espresso-deep/60 py-2.5"><span data-unit="seconds" class="block font-serif text-2xl font-semibold tabular-nums text-gold-light">00</span><span class="block text-[9px] text-cream/60">Detik</span></div>
+          </div>
+        </div>
+        <!-- Resepsi -->
+        <div id="cd-resepsi" class="rounded-2xl border border-gold/30 bg-white/[0.06] p-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="flex items-center justify-between gap-2">
+            <span class="rounded-full bg-gold/20 px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-gold-light">Resepsi</span>
+            <span class="text-[11px] text-cream/70" data-cfg="events.resepsi.dateShort">Minggu, 13 Des 2026</span>
+          </div>
+          <div class="mt-3 grid grid-cols-4 gap-2">
+            <div class="rounded-xl border border-gold/20 bg-espresso-deep/60 py-2.5"><span data-unit="days" class="block font-serif text-2xl font-semibold tabular-nums text-gold-light">00</span><span class="block text-[9px] text-cream/60">Hari</span></div>
+            <div class="rounded-xl border border-gold/20 bg-espresso-deep/60 py-2.5"><span data-unit="hours" class="block font-serif text-2xl font-semibold tabular-nums text-gold-light">00</span><span class="block text-[9px] text-cream/60">Jam</span></div>
+            <div class="rounded-xl border border-gold/20 bg-espresso-deep/60 py-2.5"><span data-unit="minutes" class="block font-serif text-2xl font-semibold tabular-nums text-gold-light">00</span><span class="block text-[9px] text-cream/60">Menit</span></div>
+            <div class="rounded-xl border border-gold/20 bg-espresso-deep/60 py-2.5"><span data-unit="seconds" class="block font-serif text-2xl font-semibold tabular-nums text-gold-light">00</span><span class="block text-[9px] text-cream/60">Detik</span></div>
+          </div>
+        </div>
+      </div>
+      <p class="mt-5 text-xs tracking-wide text-cream/70" data-aos="fade-up">Karanganyar, Jawa Tengah</p>
+    </div>
+  </section>
+
+  <!-- ── ACARA ── -->
+  <section id="acara" class="relative overflow-hidden bg-cream px-6 pb-16 pt-24 scroll-mt-4">
+    <svg class="absolute inset-0 h-full w-full opacity-[0.06]" aria-hidden="true"><rect width="100%" height="100%" fill="url(#pat-kawung)"/></svg>
+    <svg class="absolute inset-x-0 top-0 w-full" style="--bud:#E7D3AC" aria-hidden="true"><use href="#s-garland"/></svg>
+    <div class="relative">
+      <div class="text-center">
+        <p class="text-[10px] uppercase tracking-[0.35em] text-gold-deep" data-aos="fade-up">Rangkaian Acara</p>
+        <div class="mt-2 flex items-center justify-center gap-3" data-aos="fade-up">
+          <svg class="h-8 w-6 text-gold/80" aria-hidden="true"><use href="#s-gunungan"/></svg>
+          <h2 class="font-serif text-3xl font-semibold text-espresso">Akad &amp; Resepsi</h2>
+          <svg class="h-8 w-6 text-gold/80" aria-hidden="true"><use href="#s-gunungan"/></svg>
+        </div>
+        <svg class="mx-auto mt-3 h-5 w-44 text-gold" data-aos="fade-up" aria-hidden="true"><use href="#s-divider"/></svg>
+      </div>
+
+      <!-- Akad -->
+      <article class="mt-8 overflow-hidden rounded-2xl border border-gold/25 bg-white shadow-card" data-aos="fade-up">
+        <div class="relative flex items-center gap-3 bg-espresso px-5 py-4">
+          <svg class="absolute inset-0 h-full w-full opacity-[0.12]" aria-hidden="true"><rect width="100%" height="100%" fill="url(#pat-parang)"/></svg>
+          <svg class="absolute right-1.5 top-1.5 h-4 w-4" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+          <span class="relative flex h-10 w-10 items-center justify-center rounded-full border border-gold/50 text-gold-light">
+            <svg class="h-5 w-5" aria-hidden="true"><use href="#i-rings"/></svg>
+          </span>
+          <div class="relative">
+            <h3 class="font-serif text-xl font-semibold text-cream">Akad Nikah</h3>
+            <p class="text-[10px] uppercase tracking-[0.25em] text-gold-pale/80" lang="jv">Ijab Kabul</p>
+          </div>
+        </div>
+        <div class="relative space-y-3 px-5 py-5 text-sm">
+          <svg class="absolute bottom-1.5 left-1.5 h-4 w-4" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+          <svg class="absolute bottom-1.5 right-1.5 h-4 w-4" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+          <div class="flex items-start gap-3"><svg class="mt-0.5 h-5 w-5 shrink-0 text-gold-deep" aria-hidden="true"><use href="#i-calendar"/></svg><span class="font-semibold text-charcoal" data-cfg="events.akad.dateFull">Minggu Pahing, 06 Desember 2026</span></div>
+          <div class="flex items-start gap-3"><svg class="mt-0.5 h-5 w-5 shrink-0 text-gold-deep" aria-hidden="true"><use href="#i-clock"/></svg><span class="text-charcoal" data-cfg="events.akad.time">07.00 WIB – selesai</span></div>
+          <div class="flex items-start gap-3"><svg class="mt-0.5 h-5 w-5 shrink-0 text-gold-deep" aria-hidden="true"><use href="#i-pin"/></svg>
+            <div><p class="font-semibold text-charcoal" data-cfg="events.akad.venue">Hotel Permata Sari Karanganyar</p><p class="mt-0.5 text-xs text-muted" data-cfg="events.akad.address">Jl. Jend. Gatot Subroto, Gaum, Kec. Tasikmadu, Kab. Karanganyar</p></div>
+          </div>
+          <p class="border-l-2 border-gold/40 pl-3 font-display text-sm italic text-espresso-light">Diharapkan hadir sebelum prosesi ijab kabul dimulai.</p>
+
+          <div data-qr-box class="flex items-center gap-3 rounded-xl border border-gold/30 bg-cream p-3">
+            <div class="h-24 w-24 shrink-0 rounded-lg bg-white p-2 ring-1 ring-gold/30" data-qr="akad"></div>
+            <div>
+              <p class="flex items-center gap-1.5 text-xs font-bold text-espresso"><svg class="h-4 w-4 text-gold-deep" aria-hidden="true"><use href="#i-qr"/></svg>Scan QR Lokasi</p>
+              <p class="mt-1 text-[11px] leading-snug text-muted">Arahkan kamera HP ke kode QR untuk membuka Google Maps menuju lokasi akad.</p>
+            </div>
+          </div>
+
+          <div class="flex gap-2 pt-1">
+            <a data-cfg-href="events.akad.maps" href="#" target="_blank" rel="noopener" class="flex flex-1 items-center justify-center gap-2 rounded-full bg-gradient-to-br from-gold-light to-gold py-2.5 text-xs font-bold text-espresso-deep transition-transform hover:scale-[1.02]">
+              <svg class="h-4 w-4" aria-hidden="true"><use href="#i-nav"/></svg>Buka Google Maps
+            </a>
+            <a data-cal="akad" href="#" target="_blank" rel="noopener" aria-label="Simpan tanggal akad" class="rounded-full border border-gold/50 p-2.5 text-gold-deep transition-colors hover:bg-gold/10">
+              <svg class="h-4 w-4" aria-hidden="true"><use href="#i-calplus"/></svg>
+            </a>
+            <button data-copy-from="events.akad.address" data-toast="Alamat akad tersalin" aria-label="Salin alamat akad" class="rounded-full border border-gold/50 p-2.5 text-gold-deep transition-colors hover:bg-gold/10">
+              <svg class="h-4 w-4" aria-hidden="true"><use href="#i-copy"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Resepsi -->
+      <article class="mt-5 overflow-hidden rounded-2xl border border-gold/25 bg-white shadow-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="relative flex items-center gap-3 bg-espresso px-5 py-4">
+          <svg class="absolute inset-0 h-full w-full opacity-[0.12]" aria-hidden="true"><rect width="100%" height="100%" fill="url(#pat-parang)"/></svg>
+          <svg class="absolute right-1.5 top-1.5 h-4 w-4" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+          <span class="relative flex h-10 w-10 items-center justify-center rounded-full border border-gold/50 text-gold-light">
+            <svg class="h-6 w-4" aria-hidden="true"><use href="#s-gunungan"/></svg>
+          </span>
+          <div class="relative">
+            <h3 class="font-serif text-xl font-semibold text-cream">Resepsi</h3>
+            <p class="text-[10px] uppercase tracking-[0.25em] text-gold-pale/80" lang="jv">Pahargyan</p>
+          </div>
+        </div>
+        <div class="relative space-y-3 px-5 py-5 text-sm">
+          <svg class="absolute bottom-1.5 left-1.5 h-4 w-4" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+          <svg class="absolute bottom-1.5 right-1.5 h-4 w-4" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+          <div class="flex items-start gap-3"><svg class="mt-0.5 h-5 w-5 shrink-0 text-gold-deep" aria-hidden="true"><use href="#i-calendar"/></svg><span class="font-semibold text-charcoal" data-cfg="events.resepsi.dateFull">Minggu Wage, 13 Desember 2026</span></div>
+          <div class="flex items-start gap-3"><svg class="mt-0.5 h-5 w-5 shrink-0 text-gold-deep" aria-hidden="true"><use href="#i-clock"/></svg><span class="text-charcoal" data-cfg="events.resepsi.time">10.00 WIB – selesai</span></div>
+          <div class="flex items-start gap-3"><svg class="mt-0.5 h-5 w-5 shrink-0 text-gold-deep" aria-hidden="true"><use href="#i-pin"/></svg>
+            <div><p class="font-semibold text-charcoal" data-cfg="events.resepsi.venue">Rumah Bpk. Padmo Sumarno</p><p class="mt-0.5 text-xs text-muted" data-cfg="events.resepsi.address">Mulyorejo RT 01/RW 09, Tegalgede, Karanganyar</p></div>
+          </div>
+          <p class="border-l-2 border-gold/40 pl-3 font-display text-sm italic text-espresso-light">Kehadiran &amp; doa restu Anda menjadi kehormatan bagi keluarga.</p>
+
+          <div data-qr-box class="flex items-center gap-3 rounded-xl border border-gold/30 bg-cream p-3">
+            <div class="h-24 w-24 shrink-0 rounded-lg bg-white p-2 ring-1 ring-gold/30" data-qr="resepsi"></div>
+            <div>
+              <p class="flex items-center gap-1.5 text-xs font-bold text-espresso"><svg class="h-4 w-4 text-gold-deep" aria-hidden="true"><use href="#i-qr"/></svg>Scan QR Lokasi</p>
+              <p class="mt-1 text-[11px] leading-snug text-muted">Arahkan kamera HP ke kode QR untuk membuka Google Maps menuju lokasi resepsi.</p>
+            </div>
+          </div>
+
+          <div class="flex gap-2 pt-1">
+            <a data-cfg-href="events.resepsi.maps" href="#" target="_blank" rel="noopener" class="flex flex-1 items-center justify-center gap-2 rounded-full bg-gradient-to-br from-gold-light to-gold py-2.5 text-xs font-bold text-espresso-deep transition-transform hover:scale-[1.02]">
+              <svg class="h-4 w-4" aria-hidden="true"><use href="#i-nav"/></svg>Buka Google Maps
+            </a>
+            <a data-cal="resepsi" href="#" target="_blank" rel="noopener" aria-label="Simpan tanggal resepsi" class="rounded-full border border-gold/50 p-2.5 text-gold-deep transition-colors hover:bg-gold/10">
+              <svg class="h-4 w-4" aria-hidden="true"><use href="#i-calplus"/></svg>
+            </a>
+            <button data-copy-from="events.resepsi.address" data-toast="Alamat resepsi tersalin" aria-label="Salin alamat resepsi" class="rounded-full border border-gold/50 p-2.5 text-gold-deep transition-colors hover:bg-gold/10">
+              <svg class="h-4 w-4" aria-hidden="true"><use href="#i-copy"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Dress code -->
+      <div class="relative mt-5 flex items-center gap-4 rounded-2xl border border-sage/30 bg-white p-4" data-aos="fade-up">
+        <svg class="absolute -right-2 -top-2 h-5 w-5" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+        <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-sage/10 text-sage">
+          <svg class="h-5 w-5" aria-hidden="true"><use href="#i-shirt"/></svg>
+        </span>
+        <div class="flex-1">
+          <p class="text-sm font-bold text-espresso">Dress Code</p>
+          <p class="mt-0.5 text-xs text-muted">Bebas Sopan</p>
+        </div>
+        <div class="flex gap-1.5" aria-hidden="true">
+          <span class="h-5 w-5 rounded-full bg-espresso-light ring-1 ring-gold/40"></span>
+          <span class="h-5 w-5 rounded-full bg-gold ring-1 ring-gold/40"></span>
+          <span class="h-5 w-5 rounded-full bg-sage ring-1 ring-gold/40"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── GALERI (otomatis, jumlah bebas) ── -->
+  <section id="galeri" class="relative overflow-hidden bg-white px-6 pb-16 pt-24 scroll-mt-4">
+    <svg class="absolute inset-0 h-full w-full opacity-[0.05]" aria-hidden="true"><rect width="100%" height="100%" fill="url(#pat-truntum)"/></svg>
+    <svg class="absolute inset-x-0 top-0 w-full" style="--bud:#E7D3AC" aria-hidden="true"><use href="#s-garland"/></svg>
+    <svg class="absolute -right-8 top-40 h-56 w-40 rotate-12 text-gold opacity-[0.05]" aria-hidden="true"><use href="#s-gunungan"/></svg>
+    <div class="relative">
+      <div class="text-center">
+        <p class="text-[10px] uppercase tracking-[0.35em] text-gold-deep" data-aos="fade-up">Momen Kami</p>
+        <div class="mt-2 flex items-center justify-center gap-2" data-aos="fade-up">
+          <h2 class="font-serif text-3xl font-semibold text-espresso">Galeri Prewedding</h2>
+          <span id="gallery-count" class="rounded-full bg-gold/15 px-2.5 py-0.5 text-[11px] font-bold text-gold-deep">…</span>
+        </div>
+        <svg class="mx-auto mt-3 h-5 w-44 text-gold" data-aos="fade-up" aria-hidden="true"><use href="#s-divider"/></svg>
+      </div>
+      <div id="gallery-grid" class="mt-8 grid grid-cols-2 gap-3" data-aos="fade-up" data-aos-delay="100"></div>
+      <p class="mt-4 text-center text-[11px] text-muted">Ketuk foto untuk melihat lebih besar · geser kiri/kanan di dalam lightbox</p>
+    </div>
+  </section>
+
+  <!-- ── AMPLOP DIGITAL ── -->
+  <section id="kado" class="relative overflow-hidden bg-cream px-6 pb-16 pt-24">
+    <svg class="absolute inset-0 h-full w-full opacity-[0.06]" aria-hidden="true"><rect width="100%" height="100%" fill="url(#pat-kawung)"/></svg>
+    <svg class="absolute inset-x-0 top-0 w-full" style="--bud:#E7D3AC" aria-hidden="true"><use href="#s-garland"/></svg>
+    <svg class="absolute -left-6 bottom-24 h-40 w-28 -rotate-12 text-gold opacity-[0.06]" aria-hidden="true"><use href="#s-gunungan"/></svg>
+    <div class="relative">
+      <div class="text-center">
+        <p class="text-[10px] uppercase tracking-[0.35em] text-gold-deep" data-aos="fade-up">Doa Restu & Bingkisan</p>
+        <h2 class="mt-2 font-serif text-3xl font-semibold text-espresso" data-aos="fade-up">Tanda Kasih</h2>
+        <svg class="mx-auto mt-3 h-5 w-44 text-gold" data-aos="fade-up" aria-hidden="true"><use href="#s-divider"/></svg>
+        <p class="mx-auto mt-4 max-w-xs text-sm leading-relaxed text-muted" data-aos="fade-up">Kehadiran dan doa restu Anda merupakan hadiah terbaik bagi kami. Apabila berkenan mengirimkan bingkisan atau tanda kasih, kami sediakan informasi berikut dengan penuh rasa terima kasih</p>
+      </div>
+
+      <div id="accounts-wrap" class="mt-8 space-y-4"></div>
+
+      <div class="relative mt-4 flex items-center gap-3 rounded-2xl border border-gold/25 bg-white p-4" data-aos="fade-up">
+        <svg class="absolute -right-2 -top-2 h-5 w-5" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+        <svg class="h-5 w-5 shrink-0 text-gold-deep" aria-hidden="true"><use href="#i-gift"/></svg>
+        <div class="flex-1">
+          <p class="text-xs font-bold text-espresso">Kirim Kado</p>
+          <p class="mt-0.5 text-[11px] leading-snug text-muted" data-cfg="giftAddress">Rumah Bpk. Padmo Sumarno — Mulyorejo RT 01/RW 09, Tegalgede, Karanganyar (a.n. Supriyanto)</p>
+        </div>
+        <button data-copy-from="giftAddress" data-toast="Alamat kado tersalin" aria-label="Salin alamat kado" class="rounded-full border border-gold/50 p-2.5 text-gold-deep transition-colors hover:bg-gold/10">
+          <svg class="h-4 w-4" aria-hidden="true"><use href="#i-copy"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── RSVP & UCAPAN ── -->
+  <section id="ucapan" class="relative overflow-hidden bg-white px-6 pb-24 pt-24 scroll-mt-4">
+    <svg class="absolute inset-0 h-full w-full opacity-[0.05]" aria-hidden="true"><rect width="100%" height="100%" fill="url(#pat-kawung)"/></svg>
+    <svg class="absolute inset-x-0 top-0 w-full" style="--bud:#E7D3AC" aria-hidden="true"><use href="#s-garland"/></svg>
+    <svg class="absolute -left-10 bottom-40 h-64 w-44 -rotate-12 text-gold opacity-[0.05]" aria-hidden="true"><use href="#s-gunungan"/></svg>
+    <div class="relative">
+      <div class="text-center">
+        <p class="text-[10px] uppercase tracking-[0.35em] text-gold-deep" data-aos="fade-up">RSVP &amp; Doa Restu</p>
+        <div class="mt-2 flex items-center justify-center gap-3" data-aos="fade-up">
+          <svg class="h-8 w-6 text-gold/80" aria-hidden="true"><use href="#s-gunungan"/></svg>
+          <h2 class="font-serif text-3xl font-semibold text-espresso">Kirim Ucapan</h2>
+          <svg class="h-8 w-6 text-gold/80" aria-hidden="true"><use href="#s-gunungan"/></svg>
+        </div>
+        <svg class="mx-auto mt-3 h-5 w-44 text-gold" data-aos="fade-up" aria-hidden="true"><use href="#s-divider"/></svg>
+      </div>
+
+      <form id="rsvp-form" class="relative mt-8 rounded-2xl border border-gold/25 bg-cream p-5 shadow-card" data-aos="fade-up">
+        <svg class="absolute -left-2 -top-2 h-5 w-5" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+        <svg class="absolute -right-2 -top-2 h-5 w-5" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+        <svg class="absolute -bottom-2 -left-2 h-5 w-5" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+        <svg class="absolute -bottom-2 -right-2 h-5 w-5" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+
+        <label for="input-name" class="block text-xs font-bold text-espresso">Nama</label>
+        <input id="input-name" type="text" maxlength="60" placeholder="Nama Anda" required
+          class="mt-1.5 w-full rounded-xl border border-gold/30 bg-white px-4 py-2.5 text-sm outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/30">
+
+        <p class="mt-4 text-xs font-bold text-espresso">Konfirmasi Kehadiran</p>
+        <div class="mt-1.5 grid grid-cols-3 gap-2">
+          <label class="cursor-pointer">
+            <input type="radio" name="attendance" value="Hadir" class="peer sr-only" checked>
+            <span class="flex items-center justify-center gap-1 rounded-full border border-gold/30 bg-white py-2 text-[11px] font-semibold text-muted transition peer-checked:border-emerald-700 peer-checked:bg-emerald-100 peer-checked:text-emerald-800">
+              <svg class="h-3.5 w-3.5" aria-hidden="true"><use href="#i-check"/></svg>Hadir
+            </span>
+          </label>
+          <label class="cursor-pointer">
+            <input type="radio" name="attendance" value="Tidak Hadir" class="peer sr-only">
+            <span class="flex items-center justify-center gap-1 rounded-full border border-gold/30 bg-white py-2 text-[11px] font-semibold text-muted transition peer-checked:border-red-700 peer-checked:bg-red-100 peer-checked:text-red-800">
+              <svg class="h-3.5 w-3.5" aria-hidden="true"><use href="#i-x"/></svg>Tidak
+            </span>
+          </label>
+          <label class="cursor-pointer">
+            <input type="radio" name="attendance" value="Masih Ragu" class="peer sr-only">
+            <span class="flex items-center justify-center gap-1 rounded-full border border-gold/30 bg-white py-2 text-[11px] font-semibold text-muted transition peer-checked:border-amber-700 peer-checked:bg-amber-100 peer-checked:text-amber-800">
+              <svg class="h-3.5 w-3.5" aria-hidden="true"><use href="#i-help"/></svg>Ragu
+            </span>
+          </label>
+        </div>
+
+        <label for="input-message" class="mt-4 block text-xs font-bold text-espresso">Ucapan &amp; Doa</label>
+        <textarea id="input-message" rows="3" maxlength="300" required placeholder="Tulis ucapan dan doa terbaik Anda…"
+          class="mt-1.5 w-full resize-none rounded-xl border border-gold/30 bg-white px-4 py-2.5 text-sm outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/30"></textarea>
+        <p class="mt-1 text-right text-[10px] text-muted"><span id="msg-count">0</span>/300</p>
+
+        <button id="btn-submit" type="submit" class="mt-3 flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-br from-gold-light via-gold to-gold-deep py-3 text-sm font-bold text-espresso-deep shadow-glow transition-transform hover:scale-[1.02] active:scale-95 disabled:opacity-60">
+          <svg class="h-4 w-4" aria-hidden="true"><use href="#i-send"/></svg>Kirim Ucapan &amp; Konfirmasi
+        </button>
+        <p class="mt-2.5 text-center text-[10px] leading-snug text-muted">Ucapan tampil di papan doa perangkat ini &amp; diteruskan ke WhatsApp mempelai.</p>
+      </form>
+
+      <div class="mt-10">
+        <div class="flex items-center justify-center gap-2">
+          <svg class="h-5 w-5" style="--petal:#EAD9B7" aria-hidden="true"><use href="#s-flower"/></svg>
+          <h3 class="font-serif text-xl font-semibold text-espresso">Papan Ucapan &amp; Doa</h3>
+          <span id="wish-count" class="rounded-full bg-gold/15 px-2.5 py-0.5 text-[11px] font-bold text-gold-deep">0</span>
+        </div>
+        <div id="wishes-list" class="wish-scroll mt-4 max-h-[380px] space-y-3 overflow-y-auto pr-2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="relative overflow-hidden bg-espresso px-6 pb-28 pt-20 text-center">
+    <svg class="absolute inset-0 h-full w-full opacity-[0.12]" aria-hidden="true"><rect width="100%" height="100%" fill="url(#pat-parang)"/></svg>
+    <svg class="absolute inset-x-0 top-0 w-full" style="--bud:#F0DDB4;--string:#8C6D33" aria-hidden="true"><use href="#s-garland"/></svg>
+    <div class="relative">
+      <svg class="mx-auto h-16 w-12 text-gold-light" aria-hidden="true"><use href="#s-gunungan"/></svg>
+      <p class="mt-4 font-serif text-3xl font-semibold text-cream" lang="jv">Matur Nuwun</p>
+      <p class="mt-2 font-display text-lg italic text-gold-pale" lang="jv">Rahayu sagung dumadi</p>
+      <svg class="mx-auto mt-4 h-5 w-44 text-gold" aria-hidden="true"><use href="#s-divider"/></svg>
+      <p class="mt-4 text-sm text-cream/80">Kehadiran &amp; doa restu Anda adalah kehormatan bagi kami.</p>
+      <p class="mt-5 font-serif text-2xl font-semibold text-gold-light"><span data-cfg="couple.groom.nick">Supriyanto</span> <span class="font-display italic">&amp;</span> <span data-cfg="couple.bride.nick">Betty</span></p>
+      <p class="mt-1 text-[11px] text-cream/60" data-cfg="footerFamilies">Keluarga Bpk. Padmo Sumarno &amp; Keluarga Alm. Bpk. Sumat Mustopo</p>
+      <p class="mt-8 text-[10px] text-cream/40">Dibuat oleh instagram @ame_zxt</p>
+    </div>
+  </footer>
+</main>
+
+<!-- Lightbox -->
+<div id="lightbox" class="fixed inset-0 z-[80] hidden items-center justify-center bg-espresso-deep/95 p-4" role="dialog" aria-modal="true" aria-label="Foto galeri">
+  <button id="lb-close" aria-label="Tutup" class="absolute right-4 top-4 rounded-full border border-gold/40 p-2.5 text-gold-light transition-colors hover:bg-gold/20"><svg class="h-5 w-5"><use href="#i-x"/></svg></button>
+  <button id="lb-prev" aria-label="Foto sebelumnya" class="absolute left-2 top-1/2 -translate-y-1/2 rounded-full border border-gold/40 p-2.5 text-gold-light transition-colors hover:bg-gold/20 sm:left-6"><svg class="h-5 w-5"><use href="#i-chev-l"/></svg></button>
+  <button id="lb-next" aria-label="Foto berikutnya" class="absolute right-2 top-1/2 -translate-y-1/2 rounded-full border border-gold/40 p-2.5 text-gold-light transition-colors hover:bg-gold/20 sm:right-6"><svg class="h-5 w-5"><use href="#i-chev-r"/></svg></button>
+  <figure class="max-w-full text-center">
+    <img id="lb-img" src="" alt="" class="mx-auto max-h-[76vh] max-w-full rounded-lg object-contain shadow-glow">
+    <figcaption class="mt-3">
+      <p id="lb-cap" class="font-display text-lg italic text-gold-pale"></p>
+      <p id="lb-count" class="mt-1 text-[11px] tracking-widest text-cream/50"></p>
+    </figcaption>
+  </figure>
+</div>
+
+<!-- Konfirmasi hapus ucapan -->
+<div id="confirm-modal" class="fixed inset-0 z-[85] hidden items-center justify-center bg-espresso-deep/80 p-6" role="dialog" aria-modal="true" aria-label="Konfirmasi hapus ucapan">
+  <div class="w-full max-w-xs rounded-2xl border border-gold/40 bg-cream p-5 text-center shadow-soft">
+    <svg class="mx-auto h-8 w-8 text-red-700" aria-hidden="true"><use href="#i-trash"/></svg>
+    <p class="mt-2 font-serif text-lg font-semibold text-espresso">Hapus ucapan ini?</p>
+    <p class="mt-1 text-xs text-muted">Ucapan akan dihapus dari papan di perangkat ini.</p>
+    <div class="mt-4 flex gap-2">
+      <button id="confirm-no" class="flex-1 rounded-full border border-gold/50 py-2 text-sm font-semibold text-gold-deep transition-colors hover:bg-gold/10">Batal</button>
+      <button id="confirm-yes" class="flex-1 rounded-full bg-red-700 py-2 text-sm font-bold text-white transition-colors hover:bg-red-800">Hapus</button>
+    </div>
+  </div>
+</div>
+
+<!-- Musik -->
+<div id="musicWrap" class="pointer-events-none fixed inset-x-0 bottom-[86px] z-40 translate-y-4 opacity-0 transition-all duration-700">
+  <div class="mx-auto flex max-w-[430px] justify-end px-4">
+    <button id="btn-music" aria-label="Jeda musik" aria-pressed="true"
+      class="pointer-events-auto relative flex h-11 w-11 items-center justify-center rounded-full border border-gold/50 bg-espresso/90 text-gold-light shadow-glow backdrop-blur transition-transform hover:scale-110">
+      <span id="musicRing" class="ring-ping absolute inset-0 rounded-full border border-gold/50" aria-hidden="true"></span>
+      <svg id="ic-pause" class="h-5 w-5"><use href="#i-pause"/></svg>
+      <svg id="ic-play" class="hidden h-5 w-5"><use href="#i-play"/></svg>
+      <svg id="ic-mute" class="hidden h-5 w-5"><use href="#i-mute"/></svg>
+    </button>
+  </div>
+</div>
+
+<!-- Dock -->
+<nav id="dock" aria-label="Navigasi undangan"
+  class="pointer-events-none fixed bottom-3 left-1/2 z-40 w-[min(100%-24px,406px)] -translate-x-1/2 translate-y-24 rounded-full border border-gold/40 bg-espresso/95 px-2 py-1.5 opacity-0 shadow-soft backdrop-blur transition-all duration-700">
+  <div class="flex">
+    <button class="dock-btn dock-active" data-target="beranda"><svg class="h-5 w-5"><use href="#i-home"/></svg><span class="text-[9px]">Beranda</span></button>
+    <button class="dock-btn" data-target="mempelai"><svg class="h-5 w-5"><use href="#i-users"/></svg><span class="text-[9px]">Mempelai</span></button>
+    <button class="dock-btn" data-target="acara"><svg class="h-5 w-5"><use href="#i-calendar"/></svg><span class="text-[9px]">Acara</span></button>
+    <button class="dock-btn" data-target="galeri"><svg class="h-5 w-5"><use href="#i-image"/></svg><span class="text-[9px]">Galeri</span></button>
+    <button class="dock-btn" data-target="ucapan"><svg class="h-5 w-5"><use href="#i-message"/></svg><span class="text-[9px]">Ucapan</span></button>
+  </div>
+</nav>
+
+<div id="toastWrap" class="pointer-events-none fixed inset-x-0 top-4 z-[90] flex flex-col items-center gap-2 px-4"></div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
